@@ -1,0 +1,109 @@
+.plot-3d-container {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  background: #f5f5f5;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.plot-3d-canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.group-filter-panel {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  max-width: 300px;
+}
+
+.group-filter-panel h3 {
+  margin: 0 0 1rem 0;
+  color: #2c3e50;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.group-buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.group-btn {
+  padding: 0.75rem;
+  border: 2px solid transparent;
+  background: #ecf0f1;
+  color: #333;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+}
+
+.group-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.group-btn.active {
+  border-color: #2c3e50;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transform: scale(1.05);
+}
+
+.plot-info-hint {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(44, 62, 80, 0.9);
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  max-width: 250px;
+  text-align: center;
+}
+
+.plot-info-hint p {
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .plot-3d-container {
+    height: 400px;
+  }
+
+  .group-filter-panel {
+    top: 10px;
+    left: 10px;
+    padding: 1rem;
+    max-width: 200px;
+  }
+
+  .group-buttons {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.25rem;
+  }
+
+  .group-btn {
+    padding: 0.5rem;
+    font-size: 0.75rem;
+  }
+
+  .plot-info-hint {
+    bottom: 10px;
+    right: 10px;
+    padding: 0.75rem 1rem;
+    font-size: 0.8rem;
+  }
+}
